@@ -76,10 +76,12 @@ With the Dev Tools sidebar open, click the “Open Assets Dir” button. Your fi
 From the Admin screen in the browser, which will probably be at [http://localhost:8080/admin/](http://localhost:8080/admin/) unless you changed some settings or are connecting remotely, you will need to do the following steps:
 
 1. Download a desired engine version (e.g. `2026.07.04`).
+   1. The Dev Tools Sidebar in the client can show you which versions are installed, which should generally always be the latest version of both the game and the engine.
 
 2. Click the Start AutoHost button and wait for it to load
 
 3. Use the Create Lobby button to configure a new lobby
+   1. Use a game version that is compatible with your engine version. If uncertain, just check what works together to launch a single player game in the client.
 
 4. Make sure that your custom map and game version names are correct\!
 
